@@ -1,0 +1,74 @@
+{
+  "resumeDatas": [
+    {
+      "fullName": "farukh",
+      "jobTitle": "dfa",
+      "jobLocation": "asf",
+      "email": "fas",
+      "phNo": "8086061506",
+      "gitLink": "asdf",
+      "linkedinLink": "asdf",
+      "portfolioLink": "sdf",
+      "courseName": "asdf",
+      "collageName": "sdff",
+      "university": "adsff",
+      "yop": "asdf",
+      "jobName": "asdf",
+      "companyName": "asdf",
+      "companyLocation": "asdf",
+      "jobDuration": "asdf",
+      "skills": [
+        "React",
+        "Express"
+      ],
+      "summary": "I'm a passionate full-stack developer with h ands-on experience in React,Node ...",
+      "id": 1
+    },
+    {
+      "fullName": "fasdf",
+      "jobTitle": "sdf",
+      "jobLocation": "asdf",
+      "email": "asdf",
+      "phNo": "sdf",
+      "gitLink": "asdf",
+      "linkedinLink": "sadf",
+      "portfolioLink": "sdf",
+      "courseName": "asdf",
+      "collageName": "sadf",
+      "university": "adsf",
+      "yop": "sdf",
+      "jobName": "asdf",
+      "companyName": "asdf",
+      "companyLocation": "asdf",
+      "jobDuration": "sdaf",
+      "skills": [
+        "React"
+      ],
+      "summary": "I'm a passionate full-stack developer with h ands-on experience in React,Node ...",
+      "id": 2
+    },
+    {
+      "fullName": "asdf",
+      "jobTitle": "asdf",
+      "jobLocation": "asdf",
+      "email": "asdf",
+      "phNo": "asdf",
+      "gitLink": "asdf",
+      "linkedinLink": "asdf",
+      "portfolioLink": "sadf",
+      "courseName": "asdf",
+      "collageName": "asdf",
+      "university": "asdf",
+      "yop": "saf",
+      "jobName": "asdf",
+      "companyName": "sadf",
+      "companyLocation": "asfd",
+      "jobDuration": "asdf",
+      "skills": [
+        "Express"
+      ],
+      "summary": "I'm a passionate full-stack developer with hands- on experience in React,Node ...",
+      "id": 3
+    }
+  ]
+}
